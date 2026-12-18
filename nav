@@ -1,0 +1,78 @@
+        <!-- Navbar libaration war -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-50 shadow-md">
+    <div class="navbar max-w-6xl mx-auto px-4">
+      <div class="navbar-start">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-emerald-900 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="documents.html">Documents</a></li>
+            <li><a href="interviews.html">Interviews</a></li>
+            <li><a href="gallery.html">Photographs</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-xl font-bold tracking-wide">Liberation War Archive</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-end hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="hover:text-red-300">Home</a></li>
+          <li><a href="documents.html" class="hover:text-red-300">Documents</a></li>
+          <li><a href="interviews.html" class="hover:text-red-300">Interviews</a></li>
+          <li><a href="gallery.html" class="hover:text-red-300">Photographs</a></li>
+          <li><a href="contact.html" class="hover:text-red-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+
+
+
+
+                                    <!-- Navbar AgriHub -->
+  <header class="bg-base-200 text-base-content sticky top-0 z-50 shadow-sm">
+    <div class="navbar max-w-6xl mx-auto px-2 sm:px-4">
+      <div class="navbar-start w-auto lg:w-1/2">
+        <!-- Mobile Dropdown Menu (DaisyUI built-in, no JS needed) -->
+        <div class="dropdown">
+          <div tabindex="0" role="button" class="btn btn-ghost btn-sm sm:btn-md lg:hidden" aria-label="Open menu">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </div>
+          <ul tabindex="0" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-50 mt-3 w-52 p-2 shadow">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="guides.html">Farming Guides</a></li>
+            <li><a href="crops.html">Crop Details</a></li>
+            <li><a href="pests.html">Pest Control</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <a href="index.html" class="btn btn-ghost text-base sm:text-xl font-bold tracking-wide text-primary px-2">AgriHub</a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <nav class="navbar-center hidden lg:flex">
+        <ul class="menu menu-horizontal px-1 font-medium">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="guides.html">Farming Guides</a></li>
+          <li><a href="crops.html">Crop Details</a></li>
+          <li><a href="pests.html">Pest Control</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar-end w-auto lg:w-1/2 ml-auto lg:ml-0">
+        <a href="contact.html" class="btn btn-xs sm:btn-sm btn-primary whitespace-nowrap">Ask Expert</a>
+      </div>
+    </div>
+  </header>  
