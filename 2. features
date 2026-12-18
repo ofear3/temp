@@ -1,0 +1,61 @@
+    <!-- Featured Sections -->
+    <section>
+      <h2 class="text-2xl font-bold text-emerald-950 mb-6 border-l-4 border-red-700 pl-3">Featured Collections</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <!-- Card 1: Documents -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Documents" alt="Historical Documents" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-emerald-900">Catalog</span>
+            <h3 class="card-title text-emerald-950">Historical Documents</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="documents.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">View Documents</a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+        <!-- Card 2: Interviews -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Interviews" alt="Recorded Interviews" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-red-800">Testimonies</span>
+            <h3 class="card-title text-emerald-950">Recorded Interviews</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="interviews.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">Listen &amp; Watch</a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        
+        <!-- Card 3: Photographs -->
+        <div class="card bg-base-100 shadow-md border border-base-200">
+          <figure>
+            <img src="https://placehold.co/600x360/e7e5e4/1c1917?text=Photographs" alt="Photo Gallery" class="w-full h-48 object-cover">
+          </figure>
+          <div class="card-body">
+            <span class="badge badge-outline text-emerald-900">Gallery</span>
+            <h3 class="card-title text-emerald-950">Photograph Gallery</h3>
+            <p class="text-sm text-gray-600">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis nostrud exercitation.</p>
+            <div class="card-actions justify-end mt-2">
+              <a href="gallery.html" class="btn btn-sm bg-emerald-900 hover:bg-emerald-950 text-white">Open Gallery</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
